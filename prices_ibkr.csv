@@ -1,16 +1,16 @@
 Ticker,URL,Fund Currency,Price,Extended Name,Asset Allocation,Asset Class
 TPSA,https://www.google.com/finance/quote/TPSA:AMS,EUR,"236,14",iShares $ TIPS UCITS ETF USD (Acc),"10,00%",TIPS
-AMS:IBGX,https://www.google.com/finance/quote/IBGX:AMS,EUR,"157,39",iShares   Govt Bond 3-5yr UCITS ETF EUR (Dist),"15,00%",Govt Bond
-US10,https://www.borsaitaliana.it/borsa/etf/scheda/LU1407890620-ETFP.html,EUR,"88,18",Amundi Us Treas Bnd Long Datd Ucits Etf,"10,00%",Govt Bond
-AMS:IBCI,https://www.google.com/finance/quote/IBCI:AMS,EUR,"234,3",iShares   Inflation Linked Govt Bd UCITS ETF EUR A,"10,00%",TIPS
+AMS:IBGX,https://www.google.com/finance/quote/IBGX:AMS,EUR,"157,29",iShares   Govt Bond 3-5yr UCITS ETF EUR (Dist),"15,00%",Govt Bond
+US10,https://www.borsaitaliana.it/borsa/etf/scheda/LU1407890620-ETFP.html,EUR,"88,14",Amundi Us Treas Bnd Long Datd Ucits Etf,"10,00%",Govt Bond
+AMS:IBCI,https://www.google.com/finance/quote/IBCI:AMS,EUR,"234,18",iShares   Inflation Linked Govt Bd UCITS ETF EUR A,"10,00%",TIPS
 IEGZ,https://www.google.com/finance/quote/IEGZ:AMS,EUR,"143,6",iShares   Govt Bond 10-15yr UCITS ETF EUR (Dist),"10,00%",Govt Bond
-AMS:SGLD,https://www.google.com/finance/quote/SGLD:BIT,EUR,"329,4",Invesco Physical Gold ETC,"7,50%",Commodity
-AMS:IWDA,https://www.google.com/finance/quote/IWDA:AMS,EUR,"126,9",iShares Core MSCI World UCITS ETF USD (Acc),"27,00%",Stocks
-EPA:COMO,https://www.google.com/finance/quote/COMO:EPA,EUR,"34,59",Amundi Blbrg EqlWghCmdtexAgrcltr UCITS ETF A,"7,50%",Commodity
-AMS:EMIM,https://www.google.com/finance/quote/EMIM:AMS,EUR,"43,92",iShares Core MSCI EM IMI UCITS ETF USD Acc,"3,00%",Stocks
+AMS:SGLD,https://www.google.com/finance/quote/SGLD:BIT,EUR,"329,03",Invesco Physical Gold ETC,"7,50%",Commodity
+AMS:IWDA,https://www.google.com/finance/quote/IWDA:AMS,EUR,"126,96",iShares Core MSCI World UCITS ETF USD (Acc),"27,00%",Stocks
+EPA:COMO,https://www.google.com/finance/quote/COMO:EPA,EUR,"34,62",Amundi Blbrg EqlWghCmdtexAgrcltr UCITS ETF A,"7,50%",Commodity
+AMS:EMIM,https://www.google.com/finance/quote/EMIM:AMS,EUR,"44,01",iShares Core MSCI EM IMI UCITS ETF USD Acc,"3,00%",Stocks
 USD/EUR,https://www.google.com/finance/quote/USD-EUR,USD/EUR,"0,93",Dollar Eur Exchange,,Currency
 ,,,,,,
-Rome Time:,14/12/2026  16:24,,,,,
+Rome Time:,14/12/2026  16:40,,,,,
 ,,,,,,
 ,,,,,,
 ,,,,,,
@@ -21,7 +21,7 @@ Rome Time:,14/12/2026  16:24,,,,,
 ,,,,,,
 Aggiorna (scrivere un numero nuovo per rileggere Borsa Italiana):,202612141016,,,,,
 US10 prezzo di riferimento (riga 'Prezzo di riferimento' della pagina):,"87,83 - 11/12/26 17.55.00",,,,,
-US10 ultimo contratto di oggi (se manca: apertura; se oggi non ha scambiato: n/d):,"88,18",,,,,
+US10 ultimo contratto di oggi (se manca: apertura; se oggi non ha scambiato: n/d):,"88,14",,,,,
 US10 data del prezzo di riferimento:,2026-12-11,,,,,
 Ultima seduta Euronext (da IWDA):,2026-12-14,,,,,
 ,,,,,,
